@@ -1,0 +1,21 @@
+
+
+<section>
+  <h2><%= heading %></h2>
+
+  <% if (!results || results.length === 0) { %>
+    <p>No drinks found. Try another search or category.</p>
+  <% } else { %>
+    <div class="grid">
+      <% results.forEach(drink => { %>
+        <a class="card link-card" href="/details/<%= drink.idDrink %>">
+          <img src="<%= drink.strDrinkThumb %>" alt="<%= drink.strDrink %>" />
+          <div class="card-body">
+            <h3><%= drink.strDrink %></h3>
+            <p>Tap for details</p>
+          </div>
+        </a>
+      <% }) %>
+    </div>
+  <% } %>
+</section>

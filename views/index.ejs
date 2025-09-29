@@ -1,0 +1,28 @@
+
+
+<section class="card">
+  <h1>Find your next cocktail</h1>
+
+  <form class="form-grid" action="/search" method="get">
+    <label for="ingredient">Search by Ingredient</label>
+    <input id="ingredient" name="ingredient" type="text" placeholder="e.g., vodka, lime, mint" required />
+    <button type="submit">Search</button>
+  </form>
+
+  <div class="divider">or</div>
+
+  <form class="form-grid" action="/category" method="get">
+    <label for="c">Filter by Category</label>
+    <select id="c" name="c" required>
+      <option value="">-- choose a category --</option>
+      <% categories.forEach(c => { %>
+        <option value="<%= c %>"><%= c %></option>
+      <% }) %>
+    </select>
+    <button type="submit">Filter</button>
+  </form>
+
+  <div class="divider">or</div>
+
+  <a class="button button-outline" href="/random">🎲 Surprise me (Random)</a>
+</section>

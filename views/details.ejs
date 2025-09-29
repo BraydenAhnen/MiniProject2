@@ -1,0 +1,26 @@
+
+
+<article class="detail-card">
+  <img class="hero" src="<%= drink.strDrinkThumb %>" alt="<%= drink.strDrink %>" />
+  <div class="detail-body">
+    <h1><%= drink.strDrink %></h1>
+    <p><strong>Category:</strong> <%= drink.strCategory || "N/A" %></p>
+    <p><strong>Glass:</strong> <%= drink.strGlass || "N/A" %></p>
+    <% if (drink.strAlcoholic) { %>
+      <p><strong>Type:</strong> <%= drink.strAlcoholic %></p>
+    <% } %>
+
+    <h2>Ingredients</h2>
+    <ul>
+      <% ingredients.forEach(line => { %>
+        <li><%= line %></li>
+      <% }) %>
+    </ul>
+
+    <h2>Instructions</h2>
+    <p><%= drink.strInstructions || "No instructions provided." %></p>
+
+    <a class="button" href="/random">🎲 Random Again</a>
+    <a class="button button-outline" href="/">🔎 New Search</a>
+  </div>
+</article>

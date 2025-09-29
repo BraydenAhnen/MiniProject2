@@ -1,0 +1,11 @@
+
+
+<section class="card error">
+  <h2>Oops!</h2>
+  <p><%= message %></p>
+  <details>
+    <summary>Technical details</summary>
+    <pre><%= (error && (error.stack || error.message)) || "N/A" %></pre>
+  </details>
+  <a class="button" href="/">Go Home</a>
+</section>
